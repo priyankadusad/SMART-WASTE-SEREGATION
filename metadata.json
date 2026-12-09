@@ -1,0 +1,6 @@
+{
+  "name": "EcoGuide AI",
+  "description": "Smart Waste Segregation Guide for GLA University, Mathura featuring verified campus disposal rules, uncertainty-aware AI assistance, Web Speech search, interactive Campus Waste Bin Map without live GPS, and SQLite persistence.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
